@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Replication Data for: \"The effect of stimulus saliency on the modulation of ongoing neural oscillations related to thermonociception: a Registered Report\"",
-  "description": "Raw EEG recordings from a thermonociception study examining how stimulus saliency modulates ongoing neural oscillations, converted to BIDS from a Harvard Dataverse replication deposit. The dataset includes 33 BioSemi 64-channel recordings from healthy adults, with trials labelled as high or low oddball where the trigger structure allowed. It accompanies a Registered Report published in Cortex.",
-  "methods_description": "EEG was recorded with a 64-channel BioSemi ActiveTwo system during thermonociceptive stimulation. The source BDF files were read with MNE and written as BrainVision files with MNE-BIDS. Trial conditions (highOddball/lowOddball) were taken from the trial_order variable of each participant's MATLAB session file for the recordings with 24 clean triggers.",
+  "description": "Raw EEG recordings from a thermonociception study examining how stimulus saliency modulates ongoing neural oscillations, released as a replication dataset for a Registered Report. The BIDS conversion includes 33 BioSemi 64-channel recordings converted from the original BDF files and stored in BrainVision format. Trial events are labeled as high or low oddball conditions where the source trigger structure allowed.",
+  "methods_description": "EEG was recorded with a 64-channel BioSemi ActiveTwo system during thermonociceptive stimulation. Source BDF files were read with MNE and written as BrainVision using MNE-BIDS. Condition labels (highOddball/lowOddball) were taken from the trial_order variable in each participant's MATLAB session file for recordings with 24 clean trial triggers.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,15 +19,16 @@
       "term": "thermonociception"
     },
     {
-      "term": "Pain",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D010146"
+      "term": "pain"
     },
     {
       "term": "neural oscillations"
     },
     {
       "term": "stimulus saliency"
+    },
+    {
+      "term": "oddball paradigm"
     },
     {
       "term": "Registered Report"
@@ -66,9 +67,11 @@
   "formats": [
     ".eeg",
     ".json",
+    ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "source_hash": "a32d402e0291814d6235875b9ad91ac69afb658422203de8c53fae12793e050b"
+  "source_hash": "d8538936c32b5486f818194ca9f1ecf9c5105d4200460e4043aad3f9672cb600"
 }
