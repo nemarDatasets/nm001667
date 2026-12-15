@@ -1,11 +1,36 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Replication Data for: \"The effect of stimulus saliency on the modulation of ongoing neural oscillations related to thermonociception: a Registered Report\"",
+  "description": "Raw EEG recordings from a thermonociception study examining how stimulus saliency modulates ongoing neural oscillations, released as a replication dataset for a Registered Report. The BIDS conversion contains all 33 deposited BDF recordings, converted to BrainVision format. The linked article reports 35 recruited adults, with 31 contributing EEG data to the analysis.",
+  "methods_description": "The original BDF EEG recordings were read with MNE and written as BrainVision files in BIDS format using MNE-BIDS. Sampling frequencies, channel names, physical calibration and event annotations were taken from each source BDF header. Measurement dates were omitted.",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
   "authors": {
     "Chiara Leu": {
       "orcid": "0000-0002-3524-2195"
     }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "thermonociception"
+    },
+    {
+      "term": "neural oscillations"
+    },
+    {
+      "term": "stimulus saliency"
+    },
+    {
+      "term": "pain"
+    },
+    {
+      "term": "Registered Report"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.7910/DVN/542CLY",
@@ -28,14 +53,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Replication Data for: \"The effect of stimulus saliency on the modulation of ongoing neural oscillations related to thermonociception: a Registered Report\"",
-  "license": "CC0-1.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "28.18 GB (34 files)"
   ],
@@ -46,27 +68,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "description": "Raw EEG recordings acquired during thermonociceptive stimulation, supporting a Registered Report on how stimulus saliency modulates ongoing neural oscillations related to thermonociception. The dataset comprises 33 BDF recordings from the original Dataverse release, converted to BrainVision format in BIDS structure. It accompanies the published article, which reports 35 recruited adults, with 31 contributing EEG data to the analysis.",
-  "methods_description": "Original BDF EEG recordings were read with MNE and written as BrainVision files using MNE-BIDS. Sampling frequencies, channel names, calibration, and event annotations were taken from each source BDF header, and measurement dates were omitted.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "nociception"
-    },
-    {
-      "term": "neural oscillations"
-    },
-    {
-      "term": "stimulus saliency"
-    },
-    {
-      "term": "thermal stimulation"
-    },
-    {
-      "term": "Registered Report"
-    }
-  ],
-  "source_hash": "f65e079deaa0d7cea0adf7270ed02a53248d8de8994c3a1954228762a756a365"
+  "source_hash": "6d9bf092012662671d0afe503c5dc1284e16c2e1e61eddf5448fdaf1dbf7d5ba"
 }
