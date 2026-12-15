@@ -1,3 +1,7 @@
 1.0.0 2026-12-15
+  - Added highOddball/lowOddball trial_type to events of 21 recordings from the source trial_order; remaining 12 keep raw Status codes.
+  - Corrected EEG sidecars to BioSemi ActiveTwo, 50 Hz power line, 10-10 placement scheme per the article.
+  - Added left-handedness for two participants from the source workbook; removed empty weight/height columns.
+  - Reworded README/CHANGES omitted-files description.
   - Converted all 33 deposited BDF EEG recordings from Dataverse release 1.0 to BrainVision BIDS.
-  - Omitted non-recording analysis, script, workbook, and MATLAB/Letswave coverage-gap files.
+  - Omitted non-recording analysis, script, workbook, and MATLAB and Letswave files.

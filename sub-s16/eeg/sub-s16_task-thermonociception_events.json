@@ -8,7 +8,7 @@
     "Units": "s"
   },
   "trial_type": {
-    "Description": "Raw source Status code prefixed with code; meaning not documented upstream."
+    "Description": "Stimulus condition of the thermonociceptive trial (oddball design) taken from the trial_order variable of the source MATLAB session file for that participant. Where the number of recorded Status transitions could not be matched one-to-one to the 24 scheduled trials, the raw Status code prefixed with code is kept and its meaning is not documented upstream. Values highOddball and lowOddball are the condition names used in the source trial_order variable (High Oddball / Low Oddball)."
   },
   "value": {
     "Description": "Integer trigger value read from the source BDF Status channel."
