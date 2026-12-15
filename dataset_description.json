@@ -13,13 +13,12 @@
   "ReferencesAndLinks": [
     "https://doi.org/10.1016/j.cortex.2025.02.009"
   ],
-  "SourceDatasets": [
-    {
-      "DOI": "10.7910/DVN/542CLY",
-      "URL": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/542CLY&version=1.0",
-      "Version": "1.0"
-    },
-    "https://doi.org/10.7910/DVN/542CLY"
-  ],
+    "SourceDatasets": [
+        {
+            "DOI": "10.7910/DVN/542CLY",
+            "URL": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/542CLY&version=1.0",
+            "Version": "1.0"
+        }
+    ],
   "HowToAcknowledge": "Cite the source dataset at https://doi.org/10.7910/DVN/542CLY and its linked article."
 }
