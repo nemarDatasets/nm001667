@@ -1,0 +1,72 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Chiara Leu": {
+      "orcid": "0000-0002-3524-2195"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.7910/DVN/542CLY",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1016/j.cortex.2025.02.009",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001667",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001667",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Replication Data for: \"The effect of stimulus saliency on the modulation of ongoing neural oscillations related to thermonociception: a Registered Report\"",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "28.18 GB (34 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "Raw EEG recordings acquired during thermonociceptive stimulation, supporting a Registered Report on how stimulus saliency modulates ongoing neural oscillations related to thermonociception. The dataset comprises 33 BDF recordings from the original Dataverse release, converted to BrainVision format in BIDS structure. It accompanies the published article, which reports 35 recruited adults, with 31 contributing EEG data to the analysis.",
+  "methods_description": "Original BDF EEG recordings were read with MNE and written as BrainVision files using MNE-BIDS. Sampling frequencies, channel names, calibration, and event annotations were taken from each source BDF header, and measurement dates were omitted.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "nociception"
+    },
+    {
+      "term": "neural oscillations"
+    },
+    {
+      "term": "stimulus saliency"
+    },
+    {
+      "term": "thermal stimulation"
+    },
+    {
+      "term": "Registered Report"
+    }
+  ],
+  "source_hash": "f65e079deaa0d7cea0adf7270ed02a53248d8de8994c3a1954228762a756a365"
+}
