@@ -1,0 +1,3 @@
+1.0.0 2026-12-15
+  - Converted all 33 deposited BDF EEG recordings from Dataverse release 1.0 to BrainVision BIDS.
+  - Omitted non-recording analysis, script, workbook, and MATLAB/Letswave coverage-gap files.

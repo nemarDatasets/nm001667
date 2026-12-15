@@ -1,0 +1,90 @@
+Brain Vision Data Exchange Header File Version 1.0
+; Written using pybv 0.8.1
+
+[Common Infos]
+Codepage=UTF-8
+DataFile=sub-s32_task-thermonociception_eeg.eeg
+MarkerFile=sub-s32_task-thermonociception_eeg.vmrk
+DataFormat=BINARY
+; Data orientation: MULTIPLEXED=ch1,pt1, ch2,pt1 ...
+DataOrientation=MULTIPLEXED
+NumberOfChannels=65
+; Sampling interval in microseconds
+SamplingInterval=976.5625
+
+[Binary Infos]
+BinaryFormat=IEEE_FLOAT_32
+
+[Channel Infos]
+; Each entry: Ch<Channel number>=<Name>,<Reference channel name>,
+; <Resolution in "Unit">,<Unit>, Future extensions..
+; Fields are delimited by commas, some fields might be omitted (empty).
+; Commas in channel names are coded as "\1".
+Ch1=Fp1,,0.1,µV
+Ch2=AF7,,0.1,µV
+Ch3=AF3,,0.1,µV
+Ch4=F1,,0.1,µV
+Ch5=F3,,0.1,µV
+Ch6=F5,,0.1,µV
+Ch7=F7,,0.1,µV
+Ch8=FT7,,0.1,µV
+Ch9=FC5,,0.1,µV
+Ch10=FC3,,0.1,µV
+Ch11=FC1,,0.1,µV
+Ch12=C1,,0.1,µV
+Ch13=C3,,0.1,µV
+Ch14=C5,,0.1,µV
+Ch15=T7,,0.1,µV
+Ch16=TP7,,0.1,µV
+Ch17=CP5,,0.1,µV
+Ch18=CP3,,0.1,µV
+Ch19=CP1,,0.1,µV
+Ch20=P1,,0.1,µV
+Ch21=P3,,0.1,µV
+Ch22=P5,,0.1,µV
+Ch23=P7,,0.1,µV
+Ch24=P9,,0.1,µV
+Ch25=PO7,,0.1,µV
+Ch26=PO3,,0.1,µV
+Ch27=O1,,0.1,µV
+Ch28=Iz,,0.1,µV
+Ch29=Oz,,0.1,µV
+Ch30=POz,,0.1,µV
+Ch31=Pz,,0.1,µV
+Ch32=CPz,,0.1,µV
+Ch33=Fpz,,0.1,µV
+Ch34=Fp2,,0.1,µV
+Ch35=AF8,,0.1,µV
+Ch36=AF4,,0.1,µV
+Ch37=AFz,,0.1,µV
+Ch38=Fz,,0.1,µV
+Ch39=F2,,0.1,µV
+Ch40=F4,,0.1,µV
+Ch41=F6,,0.1,µV
+Ch42=F8,,0.1,µV
+Ch43=FT8,,0.1,µV
+Ch44=FC6,,0.1,µV
+Ch45=FC4,,0.1,µV
+Ch46=FC2,,0.1,µV
+Ch47=FCz,,0.1,µV
+Ch48=Cz,,0.1,µV
+Ch49=C2,,0.1,µV
+Ch50=C4,,0.1,µV
+Ch51=C6,,0.1,µV
+Ch52=T8,,0.1,µV
+Ch53=TP8,,0.1,µV
+Ch54=CP6,,0.1,µV
+Ch55=CP4,,0.1,µV
+Ch56=CP2,,0.1,µV
+Ch57=P2,,0.1,µV
+Ch58=P4,,0.1,µV
+Ch59=P6,,0.1,µV
+Ch60=P8,,0.1,µV
+Ch61=P10,,0.1,µV
+Ch62=PO8,,0.1,µV
+Ch63=PO4,,0.1,µV
+Ch64=O2,,0.1,µV
+Ch65=Status,,0.1,n/a
+
+[Comment]
+

@@ -1,0 +1,19 @@
+{
+  "onset": {
+    "Description": "Event onset from the source BDF Status channel.",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Event duration; source Status transitions are represented as instantaneous events.",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Raw source Status code prefixed with code; meaning not documented upstream."
+  },
+  "value": {
+    "Description": "Integer trigger value read from the source BDF Status channel."
+  },
+  "sample": {
+    "Description": "Zero-based source sample index of the Status transition."
+  }
+}

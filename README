@@ -1,0 +1,21 @@
+# Replication Data for: "The effect of stimulus saliency on the modulation of ongoing neural oscillations related to thermonociception: a Registered Report"
+
+Raw EEG thermonociception recordings converted from the complete set of deposited BDF recordings.
+
+## Scope
+
+Dataverse release 1.0 contains 33 original BDF EEG recordings, and all 33 were converted to BrainVision BIDS. The release also contains MATLAB session and analysis files, Letswave analysis files, scripts, tabular outputs, and a workbook; those non-recording and identifier-screen coverage-gap files were omitted. No source BDF recording was omitted.
+
+The linked article reports 35 recruited adults, 33 participants with behavioral data used in analysis, and 31 participants with EEG data used in analysis. The source release deposits 33 distinct BDF recording files. This conversion represents the 33 deposited recording identities and does not infer which recordings were excluded from the article's EEG analysis.
+
+## BIDS labels and conversion
+
+The `task-thermonociception` label comes from the source record and linked paper's thermonociceptive stimulation paradigm. Each source BDF subject number maps directly to one BIDS subject label; no cross-session or cross-study identity linkage was inferred. BDF signals and annotations were read with MNE and written as BrainVision by MNE-BIDS. Measurement dates were omitted. Sampling frequencies, channel names, physical calibration, and event annotations come from each source BDF header.
+
+## Ethics
+
+The linked article states exactly: “The local Research Ethics Committee approved all experimental procedures (Commission d’Ethique hospitalo-facultaire, Saint-Luc Hospital & UCLouvain, B403201316436).”
+
+## Source and licence
+
+Source: Dataverse release 1.0, https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/542CLY&version=1.0 (DOI 10.7910/DVN/542CLY). The source release is CC0 1.0.
